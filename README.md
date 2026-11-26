@@ -8,4 +8,8 @@ In BYU CS 356 UI Design class we were given a project to design an app that woul
 
 ![Design Screenshot 2](./README-design-screenshot2.webp)
 
+[Figma Designs](https://www.figma.com/design/OpqKlkSOyQ4QgO900BjQyb/melting-pot?node-id=0-1&t=SzIffRyOERHDvtfc-1)
+
+[Figma Prototype](https://www.figma.com/proto/OpqKlkSOyQ4QgO900BjQyb/melting-pot?node-id=0-1&t=SzIffRyOERHDvtfc-1)
+
 For a complete set of app design screenshots and more in-depth explanations on the research process, see the [design final writeup](./melting-pot-final-design-writeup.pdf).
